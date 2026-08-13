@@ -14,9 +14,7 @@ This repository contains python implementations of all 12 laboratory experiments
 It is highly recommended to run these experiments inside a virtual environment to manage dependencies properly.
 
 ```bash
-# Clone the repository
-git clone https://github.com/kamaleshcit2024/GenAi-and-lab.git
-cd GenAi-and-lab
+
 
 # Create a virtual environment
 python -m venv venv
